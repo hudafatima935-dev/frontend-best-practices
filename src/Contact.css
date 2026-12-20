@@ -1,0 +1,105 @@
+
+.contact {
+  padding: 85px 9%;
+  background: #faf9f6;
+}
+
+.contact-heading {
+  max-width: 650px;
+  margin-bottom: 40px;
+}
+
+.contact-heading h2 {
+  font-size: 32px;
+  font-weight: 600;
+  letter-spacing: -1px;
+  margin-bottom: 15px;
+  color: #292a26;
+}
+
+.contact-heading > p:last-child {
+  color: #73736c;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.contact-form {
+  max-width: 650px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 24px;
+}
+
+.form-group label {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #292a26;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #d8d7cf;
+  background: #fff;
+  color: #292a26;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #78836b;
+}
+
+.form-group textarea {
+  resize: vertical;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: #a3a39b;
+}
+
+.contact-submit {
+  padding: 14px 25px;
+  border: none;
+  background: #292a26;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.25s;
+}
+
+.contact-submit:hover {
+  background: #78836b;
+}
+
+.error {
+  color: #c04444;
+  font-size: 12px;
+  margin-top: 7px;
+}
+
+.success-message {
+  color: #526a43;
+  font-size: 14px;
+  margin-top: 20px;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .contact {
+    padding: 65px 7%;
+  }
+
+  .contact-heading h2 {
+    font-size: 27px;
+  }
+}
